@@ -44,6 +44,23 @@ This repository serves as a record of my continuous learning journey, including 
 
 ---
 
+
+## Frontend Development Projects
+
+### Weatherly – Weather Application
+
+A responsive weather application developed using HTML, CSS,
+and Vanilla JavaScript.
+
+**What I learned:**
+- DOM manipulation
+- JavaScript functions and objects
+- Arrays and array methods
+- Event handling
+- API integration
+
+[View Repository](https://github.com/ravinduvimukthi/weatherly-weather-app)
+
 ## 🎯 Learning Goals
 
 - Strengthen programming and problem-solving skills.
